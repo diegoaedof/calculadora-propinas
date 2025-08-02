@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Calculadora de Propinas</string>
+    <string name="hint_total_amount">Ingrese el monto total</string>
+    <string name="label_tip_percentage">Seleccione el porcentaje de propina</string>
+    <string name="rb_10_percent">10%</string>
+    <string name="rb_15_percent">15%</string>
+    <string name="rb_20_percent">20%</string>
+    <string name="rb_custom_tip_percentage">Otro</string>
+    <string name="hint_custom_tip_percentage">Ingrese porcentaje</string>
+    <string name="rb_custom_tip_percentage_formatted">%1$%</string>
+    <string name="label_tip_amount_formatted">Monto de propina: $%1$.2f</string>
+    <string name="label_total_amount_formatted">Cuenta total: $%1$.2f</string>
+    <string name="button_reset">Resetear</string>
+    <string name="error_invalid_amount">Por favor, ingrese un monto mayor a 0 para calcular propinas.</string>
+</resources>
+

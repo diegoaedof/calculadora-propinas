@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CalculadoraPropinas" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>
